@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Generated files
+*.log
+# Research papers (keep downloaded PDFs local)
+papers/*.pdf
+papers/**/*.pdf
+
+# Local research manuscript (review before publishing)
+/phase2_paper.pdf
